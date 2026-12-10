@@ -236,6 +236,20 @@
                     </div>
                 </section>
             </div>
+
+            <div v-else class="cart-container">
+                <div class="d-flex justify-content-between align-items-center pb-3 mb-4 border-bottom">
+                    <h2 class="h4 mb-0">Shopping Cart</h2>
+                    <button class="btn btn-outline-secondary btn-sm" v-on:click="toggleCart">Back to Lessons</button>
+                </div>
+
+                <div v-if="orderSubmitted" class="alert alert-success text-center py-4 my-3">
+                    <h4>Thank you, {{confirmationName}}!</h4>
+                    <p class="mb-2">Your order has been submitted successfully</p>
+                    <p class="mb-3">Phone: {{confirmationPhone}} | Total: <strong>AED {{confirmationTotal}}</strong></p>
+                    <button class="btn btn-primary btn-sm" v-on:click="toggleCart">Back to Lessons</button>
+                </div>
+            </div>
         </main>
 
     </div>
