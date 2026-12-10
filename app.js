@@ -37,6 +37,36 @@ var app = new Vue({
         confirmationPhone: '',
         confirmationTotal: 0
     },
+    created: function (){
+        this.fetchLessons();
+    },
+    computed:{
+        cartItemCount: function (){
+            return this.cart.reduce(function (total, item) {
+                return total + item.quantity;
+            }, 0);
+        },
+        cartTotalPrice: function (){
+            return this.cart.reduce(function (total, item) {
+                return total + (item.lesson.price * item.quantity);
+            }, 0);
+        },
+        isNameValid: function (){
+            var first = this.order.firstName.trim();
+            var last = this.order.lastName.trim();
+            if(!first || !last){
+                return false;
+            }
+            var fullName = first + last;
+            for (var i =0; i<fullName.length; i++){
+                var char = fullName[i];
+                if(!((char >= 'a' && char <= 'z') || (char >= 'A' && char <='Z') || char === '')){
+                    return false;
+                }
+            }
+            return true;
+        },
+        isPhoneValid: function (){}
+    }
 
-    
 })
