@@ -1,0 +1,24 @@
+{
+  "name": "cst3144-cw1-m00909151-frontend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "author": "Fawaaz Shaikh - M00909151",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fawaaz-Coder/CST3144-CW1-M00909151-FRONTEND.git"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Fawaaz-Coder/CST3144-CW1-M00909151-FRONTEND/issues"
+  },
+  "homepage": "https://github.com/Fawaaz-Coder/CST3144-CW1-M00909151-FRONTEND#readme",
+  "dependencies": {
+    "vue": "2.7.16"
+  }
+}

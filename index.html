@@ -52,6 +52,27 @@
                 </div>
             </div>
         </header>
+
+        <div class="container-fluid d-md-none pt-3" v-if="!showCart">
+            <div class="input-group">
+                <span class="input-group-text bg-white border-end-0">
+                    <i class="fa-solid fa-magnifying-glass text-muted"></i>
+                </span>
+                <input
+                    type="text"
+                    class="form-control border-start-0"
+                    placeholder="Search Lessons..."
+                    v-model="searchQuery"
+                    v-on:input="searchLessons"
+                >
+            </div>
+        </div>
+
+
+
     </div>
+
+  <script src="app.js"></script>
+
 </body>
 </html>
