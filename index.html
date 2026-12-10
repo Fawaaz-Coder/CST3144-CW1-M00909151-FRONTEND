@@ -120,6 +120,46 @@
                                     <label class="form-check-label" for="sort-space">Availability</label>
                             </div>
                         </div>
+
+                        <div class="filter-group">
+                            <h3 class="filter-title">
+                                <i class="fa-solid fa-arrow-up-z-a text-primary"></i>
+                                Order
+                            </h3>
+                            <div class="form-check">
+                                <input
+                                    class="form-check-input"
+                                    type="radio"
+                                    id="order-asc"
+                                    value="asc"
+                                    v-model="sortOrder"
+                                >
+                                <label class="form-check-label" for="order-asc">Ascending</label>
+                            </div>
+                            <div class="form-check">
+                                <input 
+                                class="form-check-input"
+                                type="radio"
+                                id="order-desc"
+                                value="desc"
+                                v-model="sortOrder"
+                                >
+                                <label class="form-check-label" for="order-desc">Descending</label>
+                            </div>
+                        </div>
+
+                        <div class="filter-group">
+                            <h3 class="filter-title">
+                                <i class="fa-solid fa-chalkboard-user text-primary"></i>
+                                Teacher
+                            </h3>
+                            <select class="form-select form-select-sm" v-model="selectedTeacher">
+                                <option value="">All Teachers</option>
+                                <option v-for="teacher in teacherList" :key="teacher" :value="teacher">
+                                    {{teacher}}
+                                </option>
+                            </select>
+                        </div>
                     </div>
                 </aside>
             </div>
