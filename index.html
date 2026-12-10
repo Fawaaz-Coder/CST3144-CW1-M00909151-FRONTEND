@@ -68,7 +68,62 @@
             </div>
         </div>
 
+        <main class="container-fluid py-4">
+            <div v-if="!showCart" class="row">
+                <aside class="col-lg-3 col-md-4 mb-4">
+                    <div class="filter-card">
+                        <div class="filter-group">
+                            <h3 class="filter-title">
+                                <i class="fa-solid fa-arrow-down-short-wide text-primary"></i>
+                                Sort By
+                            </h3>
+                            <div class="form-check">
+                                <input
+                                    class="form-check-input"
+                                    type="radio"
+                                    id="sort-topic"
+                                    value="topic"
+                                    v-model="sortAttribute"
+                                >
+                                <label class="form-check-label" for="sort-topic">Subject</label>
+                            </div>
+                            <div class="form-check">
+                                <input
+                                    class="form-check-input"
+                                    type="radio"
+                                    id="sort-location"
+                                    value="location"
+                                    v-model="sortAttribute"
+                                >
+                                <label class="form-check-label" for="sort-location">Location</label>
+                            </div>
 
+                            <div class="form-check">
+                                <input 
+                                    class="form-check-input"
+                                    type="radio"
+                                    id="sort-price"
+                                    value="price"
+                                    v-model="sortAttribute"
+                                >
+                                <label class="form-check-label" for="sort-price">Price</label>
+                            </div>
+
+                            <div class="form-check">
+                                <input 
+                                    class="form-check-input"
+                                    type="radio"
+                                    id="sort-space"
+                                    value="space"
+                                    v-model="sortAttribute"
+                                    >
+                                    <label class="form-check-label" for="sort-space">Availability</label>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </main>
 
     </div>
 
