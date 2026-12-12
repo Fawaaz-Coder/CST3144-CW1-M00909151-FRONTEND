@@ -6,7 +6,7 @@ var app = new Vue({
         lessons: [],
         cart: [],
         showCart: false,
-        showAttribute: 'topic',
+        sortAttribute: 'topic',
         sortOrder: 'asc',
         searchQuery: '',
         selectedTeacher: '',
