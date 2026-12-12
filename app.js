@@ -2,7 +2,7 @@ var app = new Vue({
     el: "#app",
     data: {
         siteName: "After School Activities",
-        serverUrl: "https:localhost:3000",
+        serverUrl: "http:localhost:3000",
         lessons: [],
         cart: [],
         showCart: false,
