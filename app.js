@@ -2,7 +2,7 @@ var app = new Vue({
     el: "#app",
     data: {
         siteName: "After School Activities",
-        serverUrl: "http:localhost:3000",
+        serverUrl: "https://m00909151-after-school.onrender.com",
         lessons: [],
         cart: [],
         showCart: false,
@@ -60,7 +60,7 @@ var app = new Vue({
             var fullName = first + last;
             for (var i = 0; i < fullName.length; i++) {
                 var char = fullName[i];
-                if (!((char >= 'a' && char <= 'z') || (char >= 'A' && char <= 'Z') || char === '')) {
+                if (!((char >= 'a' && char <= 'z') || (char >= 'A' && char <= 'Z') || char === ' ')) {
                     return false;
                 }
             }
